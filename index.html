@@ -1,0 +1,893 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Ikenga Farm's & Allied Products</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+</head>
+<body>
+
+    
+
+<!-- Header / Navbar -->
+<header class="bg-white shadow-sm fixed w-full z-50">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8" aria-label="Top">
+    <div class="flex items-center justify-between h-16">
+
+  <!-- Logo -->
+<a href="index.html" class="flex items-center gap-3">
+    
+    <!-- Image Logo -->
+    <img src="p3.png" alt="Ikenga Farms Logo"
+         class="h-20 w-15 object-contain">
+
+    <!-- Farm Name -->
+    <span class="text-lg md:text-2xl font-semibold text-green-700">
+        Ikenga Farm's
+    </span>
+</a>
+    
+    
+    <!-- Desktop links -->
+    <div class="hidden md:flex space-x-6">
+    <a href="index.html" class="text-base font-medium text-green-700 hover:text-green-900">Home</a>
+    <a href="about.html" class="text-base font-medium text-green-700 hover:text-green-900">About Us</a>
+    <a href="services.html" class="text-base font-medium text-green-700 hover:text-green-900">Our services</a>
+    <a href="contact.html" class="text-base font-medium text-green-700 hover:text-green-900">Contact Us</a>
+    </div>
+    
+    
+    <!-- Mobile menu button -->
+    <div class="md:hidden">
+    <button data-collapse-toggle="mobile-menu" type="button" class="inline-flex items-center justify-center rounded-md p-2 text-green-700 hover:bg-green-50 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-green-500" aria-controls="mobile-menu" aria-expanded="false">
+    <span class="sr-only">Open main menu</span>
+    <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+    </svg>
+    </div>
+    </div>
+    
+    
+    <!-- Mobile menu -->
+    <div class="hidden md:hidden" id="mobile-menu">
+    <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+    <a href="index.html" class="block px-3 py-2 rounded-md text-base font-medium text-green-700 hover:bg-green-50">Home</a>
+    <a href="about.html" class="block px-3 py-2 rounded-md text-base font-medium text-green-700 hover:bg-green-50">About Us</a>
+    <a href="services.html" class="block px-3 py-2 rounded-md text-base font-medium text-green-700 hover:bg-green-50">Our Services</a>
+    <a href="contact.html" class="block px-3 py-2 rounded-md text-base font-medium text-green-700 hover:bg-green-50">Contact Us</a>
+    </div>
+    </div>
+    </nav>
+    </header>
+  
+
+  
+
+ <!-- Hero -->
+<section class="relative bg-gray-700 bg-blend-multiply
+                bg-[url('HERO.jpeg')] bg-cover bg-center
+                min-h-[60vh] sm:min-h-[70vh] md:min-h-[80vh] lg:min-h-screen
+                flex items-center">
+
+
+  <div class="relative px-4 mx-auto max-w-screen-xl text-center py-24 lg:py-56">
+    
+    <!-- Title -->
+    <h1 class="mb-4 font-extrabold tracking-tight leading-none text-white md:text-6xl lg:text-4xl"
+        data-aos="fade-down" data-aos-delay="200">
+      Welcome To Ikenga Farms & Allied products
+    </h1>
+
+    <!-- Subtitle -->
+    <p class="text-white text-lg sm:px-16 lg:px-48"
+       data-aos="fade-up" data-aos-delay="400">
+      <h2>  We provide quality eggs, broilers, and livestock raised with care,
+      proper feeding, and hygienic farm practices.</h1>
+    </p>
+
+
+    <div class="mt-6 flex flex-col sm:flex-row gap-4 justify-center">
+      <a href="services.html"
+         class="px-6 py-3 bg-green-600 hover:bg-green-700 rounded-full text-white font-medium transition">
+        View Products
+      </a>
+
+      <a href="contact.html"
+         class="px-6 py-3 border border-white hover:bg-white hover:text-gray-800 rounded-full font-medium transition">
+        Contact Us
+      </a>
+    </div>
+
+
+  </div>
+</section>
+
+<!-- AOS Library -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1200,
+    once: true
+  });
+</script>
+
+<!-- Custom fade-in animation for overlay -->
+<style>
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  .animate-fadeIn {
+    animation: fadeIn 2s ease-in forwards;
+  }
+</style>
+
+
+<section class="bg-white py-16 px-4 md:px-12">
+  <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+
+    <!-- Farm Image -->
+    <div>
+      <img src="p2.jpg" alt="Our Poultry Farm"
+        class="rounded-2xl shadow-lg w-full object-cover">
+    </div>
+
+    <!-- Content -->
+    <div>
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">
+        About Our Farm
+      </h2>
+      <p class="text-gray-600 mb-6">
+        We are a family-owned poultry farm committed to raising healthy birds and
+        delivering fresh, high-quality poultry products to homes, restaurants,
+        and businesses. Our journey started with a small backyard flock and has
+        grown into a trusted farm serving our community daily.
+      </p>
+
+      <!-- Experience Counters -->
+      <div class="grid grid-cols-3 gap-6 text-center mb-8">
+        <div>
+          <h3 class="text-3xl font-bold text-green-600" data-purecounter-start="0"
+              data-purecounter-end="10"
+              data-purecounter-duration="2"
+              class="purecounter">10+</h3>
+          <p class="text-sm text-gray-500">Years Experience</p>
+        </div>
+
+        <div>
+          <h3 class="text-3xl font-bold text-green-600">5,000+</h3>
+          <p class="text-sm text-gray-500">Birds Raised</p>
+        </div>
+
+        <div>
+          <h3 class="text-3xl font-bold text-green-600">1,200+</h3>
+          <p class="text-sm text-gray-500">Happy Customers</p>
+        </div>
+      </div>
+
+      <!-- Farming Method Accordion (Flowbite JS Component) -->
+      <div id="accordion-about" data-accordion="collapse">
+
+        <!-- Farming Method -->
+        <h2 id="accordion-about-heading-1">
+          <button type="button"
+            class="flex items-center justify-between w-full py-4 font-medium text-left text-gray-700 border-b"
+            data-accordion-target="#accordion-about-body-1"
+            aria-expanded="true"
+            aria-controls="accordion-about-body-1">
+            <span>Our Farming Method</span>
+            <svg data-accordion-icon class="w-5 h-5 rotate-180 shrink-0"
+              fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd"
+                d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.24 4.5a.75.75 0 01-1.08 0l-4.24-4.5a.75.75 0 01.02-1.06z"
+                clip-rule="evenodd"></path>
+            </svg>
+          </button>
+        </h2>
+        <div id="accordion-about-body-1" class="hidden"
+          aria-labelledby="accordion-about-heading-1">
+          <div class="py-4 text-gray-600">
+            We follow strict hygiene, proper vaccination schedules, and balanced
+            nutrition programs to ensure our birds grow naturally and remain disease-free.
+            Our housing system provides proper ventilation, clean water supply,
+            and stress-free environments for optimal productivity.
+          </div>
+        </div>
+
+        <!-- Why Trust Us -->
+        <h2 id="accordion-about-heading-2">
+          <button type="button"
+            class="flex items-center justify-between w-full py-4 font-medium text-left text-gray-700 border-b"
+            data-accordion-target="#accordion-about-body-2"
+            aria-expanded="false"
+            aria-controls="accordion-about-body-2">
+            <span>Why Customers Trust Us</span>
+            <svg data-accordion-icon class="w-5 h-5 shrink-0"
+              fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd"
+                d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.24 4.5a.75.75 0 01-1.08 0l-4.24-4.5a.75.75 0 01.02-1.06z"
+                clip-rule="evenodd"></path>
+            </svg>
+          </button>
+        </h2>
+        <div id="accordion-about-body-2" class="hidden"
+          aria-labelledby="accordion-about-heading-2">
+          <div class="py-4 text-gray-600">
+            Customers rely on us because we deliver consistently fresh products,
+            maintain transparent farming practices, and prioritize animal welfare.
+            Every order reflects our promise of quality, reliability, and honest farming.
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="bg-gray-50 py-16 px-4 md:px-12">
+  <div class="max-w-7xl mx-auto text-center mb-12">
+    <h2 class="text-3xl md:text-4xl font-bold text-gray-800">
+      Our Commitment to Quality
+    </h2>
+    <p class="text-gray-600 mt-4">
+      We are dedicated to raising healthy poultry while maintaining trust,
+      transparency, and sustainability in everything we do.
+    </p>
+  </div>
+
+  <!-- 4 Columns Grid -->
+  <div class="max-w-7xl mx-auto grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+
+    <!-- Our Vision -->
+    <div class="p-6 bg-white rounded-2xl shadow hover:shadow-lg transition">
+      <div class="mb-4 text-green-600">
+        🌱
+      </div>
+      <h3 class="text-xl font-semibold mb-3">Our Vision</h3>
+      <p class="text-gray-600 text-sm">
+        To become a leading provider of fresh, healthy poultry products known
+        for quality farming, innovation, and customer satisfaction.
+      </p>
+    </div>
+
+    <!-- Our Mission -->
+    <div class="p-6 bg-white rounded-2xl shadow hover:shadow-lg transition">
+      <div class="mb-4 text-green-600">
+        🐔
+      </div>
+      <h3 class="text-xl font-semibold mb-3">Our Mission</h3>
+      <p class="text-gray-600 text-sm">
+        We are committed to raising birds using hygienic practices, balanced
+        nutrition, and ethical farming to deliver safe food to every table.
+      </p>
+    </div>
+
+    <!-- Quality Assurance -->
+    <div class="p-6 bg-white rounded-2xl shadow hover:shadow-lg transition">
+      <div class="mb-4 text-green-600">
+        ✔️
+      </div>
+      <h3 class="text-xl font-semibold mb-3">Quality Assurance</h3>
+      <p class="text-gray-600 text-sm">
+        Every bird is carefully monitored through proper vaccination,
+        clean housing, and expert supervision to ensure premium quality.
+      </p>
+    </div>
+
+    <!-- Customer Trust (Expandable using Flowbite JS) -->
+    <div class="p-6 bg-white rounded-2xl shadow hover:shadow-lg transition">
+      <div class="mb-4 text-green-600">
+        🤝
+      </div>
+      <h3 class="text-xl font-semibold mb-3">Customer Trust</h3>
+      <p class="text-gray-600 text-sm mb-4">
+        We believe trust is earned through transparency and reliability.
+      </p>
+
+      <!-- Flowbite Collapse Toggle -->
+      <button data-collapse-toggle="trust-details"
+        class="text-green-700 font-medium hover:underline"
+        type="button">
+        Learn More
+      </button>
+
+      <div id="trust-details" class="hidden mt-3 text-sm text-gray-600">
+        We maintain open communication, consistent supply, and honest
+        pricing so our customers always know they are getting the best
+        from our farm.
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+<section class="bg-white py-16 px-4 md:px-12">
+  <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+
+    <!-- Image Side -->
+    <div>
+      <img src="p4.jpeg" alt="Clean Poultry Housing"
+           class="rounded-2xl shadow-lg object-cover w-80">
+    </div>
+
+    <!-- Content Side -->
+    <div>
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">
+        How We Raise Our Birds
+      </h2>
+      <p class="text-gray-600 mb-6">
+        Our farming practices are built on health, safety, and sustainability.
+        Every bird is raised in a carefully managed environment to ensure
+        quality poultry products you can trust.
+      </p>
+
+      <!-- Flowbite Accordion -->
+      <div id="farming-accordion" data-accordion="collapse">
+
+        <!-- Housing -->
+        <h2 id="accordion-heading-1">
+          <button type="button"
+            class="flex items-center justify-between w-full py-4 font-medium text-left border-b"
+            data-accordion-target="#accordion-body-1"
+            aria-expanded="true">
+            <span>🏡 Clean & Ventilated Housing</span>
+            <svg data-accordion-icon class="w-5 h-5 rotate-180 shrink-0"
+              fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd"
+                d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.24 4.5a.75.75 0 01-1.08 0l-4.24-4.5a.75.75 0 01.02-1.06z"
+                clip-rule="evenodd"></path>
+            </svg>
+          </button>
+        </h2>
+        <div id="accordion-body-1" class="hidden">
+          <p class="py-4 text-gray-600">
+            Our poultry houses are designed with proper airflow, spacing, and
+            sanitation routines to reduce stress and prevent disease,
+            ensuring birds grow in a healthy environment.
+          </p>
+        </div>
+
+        <!-- Feeding -->
+        <h2 id="accordion-heading-2">
+          <button type="button"
+            class="flex items-center justify-between w-full py-4 font-medium text-left border-b"
+            data-accordion-target="#accordion-body-2">
+            <span>🌾 Proper Feeding Programs</span>
+            <svg data-accordion-icon class="w-5 h-5 shrink-0"
+              fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd"
+                d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.24 4.5a.75.75 0 01-1.08 0l-4.24-4.5a.75.75 0 01.02-1.06z"
+                clip-rule="evenodd"></path>
+            </svg>
+          </button>
+        </h2>
+        <div id="accordion-body-2" class="hidden">
+          <p class="py-4 text-gray-600">
+            We provide balanced nutrition tailored to each growth stage,
+            supporting strong immunity, healthy weight gain, and high-quality production.
+          </p>
+        </div>
+
+        <!-- Vaccination -->
+        <h2 id="accordion-heading-3">
+          <button type="button"
+            class="flex items-center justify-between w-full py-4 font-medium text-left border-b"
+            data-accordion-target="#accordion-body-3">
+            <span>💉 Vaccination Schedules</span>
+            <svg data-accordion-icon class="w-5 h-5 shrink-0"
+              fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd"
+                d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.24 4.5a.75.75 0 01-1.08 0l-4.24-4.5a.75.75 0 01.02-1.06z"
+                clip-rule="evenodd"></path>
+            </svg>
+          </button>
+        </h2>
+        <div id="accordion-body-3" class="hidden">
+          <p class="py-4 text-gray-600">
+            Our birds follow strict vaccination programs supervised by professionals
+            to prevent disease and maintain safe, healthy poultry production.
+          </p>
+        </div>
+
+        <!-- Biosecurity -->
+        <h2 id="accordion-heading-4">
+          <button type="button"
+            class="flex items-center justify-between w-full py-4 font-medium text-left border-b"
+            data-accordion-target="#accordion-body-4">
+            <span>🛡️ Biosecurity Practices</span>
+            <svg data-accordion-icon class="w-5 h-5 shrink-0"
+              fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd"
+                d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.24 4.5a.75.75 0 01-1.08 0l-4.24-4.5a.75.75 0 01.02-1.06z"
+                clip-rule="evenodd"></path>
+            </svg>
+          </button>
+        </h2>
+        <div id="accordion-body-4" class="hidden">
+          <p class="py-4 text-gray-600">
+            We control farm access, maintain strict sanitation, and monitor flock health
+            daily to protect birds from contamination and external risks.
+          </p>
+        </div>
+
+        <!-- Humane Handling -->
+        <h2 id="accordion-heading-5">
+          <button type="button"
+            class="flex items-center justify-between w-full py-4 font-medium text-left"
+            data-accordion-target="#accordion-body-5">
+            <span>🐓 Humane Bird Handling</span>
+            <svg data-accordion-icon class="w-5 h-5 shrink-0"
+              fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd"
+                d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.24 4.5a.75.75 0 01-1.08 0l-4.24-4.5a.75.75 0 01.02-1.06z"
+                clip-rule="evenodd"></path>
+            </svg>
+          </button>
+        </h2>
+        <div id="accordion-body-5" class="hidden">
+          <p class="py-4 text-gray-600">
+            We treat every bird with care, minimizing stress and ensuring ethical
+            management throughout their growth cycle.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- CTA Section -->
+  <section class="bg-green-700 text-white py-12" data-aos="fade-up">
+    <div class="max-w-6xl mx-auto text-center px-6">
+      <h2 class="text-2xl font-bold">Need Bulk Supply?</h2>
+      <p class="mt-2">Contact us today for wholesale orders of poultry, livestock, and allied products.</p>
+      <a href="contact.html" class="mt-4 inline-block bg-white text-green-700 font-semibold px-6 py-3 rounded-xl">Contact Us</a>
+    </div>
+  </section>
+
+
+  <section class="bg-gray-50 py-16 px-4 md:px-12">
+  <div class="max-w-7xl mx-auto text-center mb-12">
+    <h2 class="text-3xl md:text-4xl font-bold text-gray-800">Why Customers Trust Us</h2>
+    <p class="text-gray-600 mt-4">
+      At Ikenga Farms, our commitment to quality, transparency, and care keeps our customers coming back.
+    </p>
+  </div>
+
+  <!-- Cards Grid -->
+  <div class="max-w-7xl mx-auto grid gap-8 sm:grid-cols-2 lg:grid-cols-5 text-center">
+
+    <!-- Consistent Supply -->
+    <div class="bg-white rounded-2xl shadow hover:shadow-lg p-6 transition">
+      <div class="text-green-600 mb-4 text-4xl">📦</div>
+      <h3 class="font-semibold text-lg mb-2">Consistent Supply</h3>
+      <p class="text-gray-600 text-sm">
+        We ensure fresh poultry and eggs are available every day for our customers.
+      </p>
+    </div>
+
+    <!-- Honest Pricing -->
+    <div class="bg-white rounded-2xl shadow hover:shadow-lg p-6 transition">
+      <div class="text-green-600 mb-4 text-4xl">💰</div>
+      <h3 class="font-semibold text-lg mb-2">Honest Pricing</h3>
+      <p class="text-gray-600 text-sm">
+        Our prices are fair, transparent, and consistent with market standards.
+      </p>
+    </div>
+
+    <!-- Healthy Birds -->
+    <div class="bg-white rounded-2xl shadow hover:shadow-lg p-6 transition">
+      <div class="text-green-600 mb-4 text-4xl">🐓</div>
+      <h3 class="font-semibold text-lg mb-2">Healthy Birds</h3>
+      <p class="text-gray-600 text-sm">
+        Birds are vaccinated, well-fed, and raised in hygienic conditions.
+      </p>
+    </div>
+
+    <!-- Transparent Operations -->
+    <div class="bg-white rounded-2xl shadow hover:shadow-lg p-6 transition">
+      <div class="text-green-600 mb-4 text-4xl">🔍</div>
+      <h3 class="font-semibold text-lg mb-2">Transparent Operations</h3>
+      <p class="text-gray-600 text-sm">
+        We maintain open communication and provide visibility into our farming practices.
+      </p>
+    </div>
+
+    <!-- Customer Satisfaction -->
+    <div class="bg-white rounded-2xl shadow hover:shadow-lg p-6 transition">
+      <div class="text-green-600 mb-4 text-4xl">⭐</div>
+      <h3 class="font-semibold text-lg mb-2">Customer Satisfaction</h3>
+      <p class="text-gray-600 text-sm">
+        Your happiness is our priority — from product quality to timely delivery.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+  <section class="bg-white py-16 px-4 md:px-12">
+  <div class="max-w-7xl mx-auto text-center mb-10">
+    <h2 class="text-3xl md:text-4xl font-bold text-gray-800">Meet Our Farm Family</h2>
+    <p class="text-gray-600 mt-3">
+      Our success comes from dedicated people, strong teamwork, and a healthy farming environment.
+    </p>
+  </div>
+
+  <!-- Flowbite Tabs -->
+  <div class="mb-8 border-b border-gray-200">
+    <ul class="flex flex-wrap justify-center -mb-px text-sm font-medium text-center"
+        id="farmTabs" data-tabs-toggle="#farmTabsContent" role="tablist">
+
+      <li class="mr-2">
+        <button class="inline-block p-4 border-b-2 rounded-t-lg"
+          id="staff-tab" data-tabs-target="#staff" type="button" role="tab">
+          Staff
+        </button>
+      </li>
+
+      <li class="mr-2">
+        <button class="inline-block p-4 border-b-2 rounded-t-lg"
+          id="members-tab" data-tabs-target="#members" type="button" role="tab">
+          Team Moments
+        </button>
+      </li>
+
+      <li>
+        <button class="inline-block p-4 border-b-2 rounded-t-lg"
+          id="farm-tab" data-tabs-target="#farm" type="button" role="tab">
+          Our Farm
+        </button>
+      </li>
+
+    </ul>
+  </div>
+
+  <!-- Tab Content -->
+  <div id="farmTabsContent">
+
+    <!-- Staff -->
+    <div class="hidden" id="staff" role="tabpanel">
+      <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+
+        <!-- Staff Card -->
+        <div class="bg-gray-50 rounded-xl p-4 text-center shadow">
+          <img src="images/staff1.jpg"
+               class="w-32 h-32 mx-auto rounded-full object-cover mb-4">
+          <h4 class="font-semibold text-lg">Farm Manager</h4>
+          <p class="text-sm text-gray-600">Oversees bird health and operations.</p>
+        </div>
+
+        <div class="bg-gray-50 rounded-xl p-4 text-center shadow">
+          <img src="images/staff2.jpg"
+               class="w-32 h-32 mx-auto rounded-full object-cover mb-4">
+          <h4 class="font-semibold text-lg">Veterinary Supervisor</h4>
+          <p class="text-sm text-gray-600">Ensures vaccination and safety.</p>
+        </div>
+
+        <div class="bg-gray-50 rounded-xl p-4 text-center shadow">
+          <img src="images/staff3.jpg"
+               class="w-32 h-32 mx-auto rounded-full object-cover mb-4">
+          <h4 class="font-semibold text-lg">Production Officer</h4>
+          <p class="text-sm text-gray-600">Manages feeding and growth cycle.</p>
+        </div>
+
+        <div class="bg-gray-50 rounded-xl p-4 text-center shadow">
+          <img src="images/staff4.jpg"
+               class="w-32 h-32 mx-auto rounded-full object-cover mb-4">
+          <h4 class="font-semibold text-lg">Logistics Coordinator</h4>
+          <p class="text-sm text-gray-600">Handles delivery and supply chain.</p>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Members / Team Moments -->
+    <div class="hidden" id="members" role="tabpanel">
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <img src="images/team1.jpg" class="rounded-lg shadow cursor-pointer"
+             data-modal-target="imageModal" data-modal-toggle="imageModal">
+        <img src="images/team2.jpg" class="rounded-lg shadow cursor-pointer"
+             data-modal-target="imageModal" data-modal-toggle="imageModal">
+        <img src="images/team3.jpg" class="rounded-lg shadow cursor-pointer"
+             data-modal-target="imageModal" data-modal-toggle="imageModal">
+      </div>
+    </div>
+
+    <!-- Farm Pictures -->
+    <div class="hidden" id="farm" role="tabpanel">
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <img src="p8.png" class="rounded-lg shadow cursor-pointer"
+             data-modal-target="imageModal" data-modal-toggle="imageModal">
+        <img src="p10.jpeg" class="rounded-lg shadow cursor-pointer"
+             data-modal-target="imageModal" data-modal-toggle="imageModal">
+        <img src="p2.jpg" class="rounded-lg shadow cursor-pointer"
+             data-modal-target="imageModal" data-modal-toggle="imageModal">
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<section class="bg-gray-50 py-16 px-4 md:px-12">
+  <div class="max-w-7xl mx-auto text-center mb-12">
+    <h2 class="text-3xl md:text-4xl font-bold text-gray-800">Our Farm Environment & Operations</h2>
+    <p class="text-gray-600 mt-4">
+      We combine hygiene, care, and efficiency in all our farm practices. Explore how we raise healthy birds.
+    </p>
+  </div>
+
+  <!-- Operations Grid -->
+  <div class="max-w-7xl mx-auto grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+
+    <!-- Poultry Houses -->
+    <div class="relative group cursor-pointer rounded-xl overflow-hidden shadow-lg"
+         data-modal-target="envModal" data-modal-toggle="envModal"
+         onclick="showImage('images/housing.jpg')">
+      <img src="p9.jpeg" alt="Poultry Houses" class="w-full h-64 object-cover transition-transform group-hover:scale-110">
+      <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition flex flex-col justify-center items-center text-center p-4">
+        <h3 class="text-white text-xl font-bold mb-2">🏡 Poultry Houses</h3>
+        <p class="text-gray-200 text-sm">
+          Clean, ventilated housing that ensures healthy and stress-free birds.
+        </p>
+      </div>
+    </div>
+
+    <!-- Feeding Systems -->
+    <div class="relative group cursor-pointer rounded-xl overflow-hidden shadow-lg"
+         data-modal-target="envModal" data-modal-toggle="envModal"
+         onclick="showImage('images/feeding.jpg')">
+      <img src="p10.jpeg" alt="Feeding Systems" class="w-full h-64 object-cover transition-transform group-hover:scale-110">
+      <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition flex flex-col justify-center items-center text-center p-4">
+        <h3 class="text-white text-xl font-bold mb-2">🌾 Feeding Systems</h3>
+        <p class="text-gray-200 text-sm">
+          Balanced nutrition at every growth stage using efficient feeders.
+        </p>
+      </div>
+    </div>
+
+    <!-- Egg Collection -->
+    <div class="relative group cursor-pointer rounded-xl overflow-hidden shadow-lg"
+         data-modal-target="envModal" data-modal-toggle="envModal"
+         onclick="showImage('images/egg-collection.jpg')">
+      <img src="P13.jpeg" alt="Egg Collection" class="w-full h-64 object-cover transition-transform group-hover:scale-110">
+      <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition flex flex-col justify-center items-center text-center p-4">
+        <h3 class="text-white text-xl font-bold mb-2">🥚 Egg Collection</h3>
+        <p class="text-gray-200 text-sm">
+          Eggs collected carefully multiple times a day for freshness and hygiene.
+        </p>
+      </div>
+    </div>
+
+    <!-- Sanitation Practices -->
+    <div class="relative group cursor-pointer rounded-xl overflow-hidden shadow-lg"
+         data-modal-target="envModal" data-modal-toggle="envModal"
+         onclick="showImage('images/sanitation.jpg')">
+      <img src="p12.jpeg" alt="Sanitation Practices" class="w-full h-64 object-cover transition-transform group-hover:scale-110">
+      <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition flex flex-col justify-center items-center text-center p-4">
+        <h3 class="text-white text-xl font-bold mb-2">🧼 Sanitation</h3>
+        <p class="text-gray-200 text-sm">
+          Regular cleaning of houses, feeders, and equipment to maintain hygiene.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+    <!-- Testimonial Slider Section -->
+<section class="bg-gray-50 py-16">
+    <div class="max-w-4xl mx-auto px-6">
+      <h2 class="text-3xl font-bold text-center text-green-700 mb-12">What Our Customers Say</h2>
+  
+      <div id="testimonial-carousel" class="relative w-full" data-carousel="slide">
+        <!-- Carousel wrapper -->
+        <div class="relative h-72 overflow-hidden rounded-lg">
+  
+          <!-- Item 1 -->
+          <div class="hidden duration-700 ease-in-out" data-carousel-item>
+            <div class="bg-white shadow-md rounded-xl p-6 text-center h-full flex flex-col justify-center">
+              <img class="w-16 h-16 mx-auto rounded-full mb-4" src="https://randomuser.me/api/portraits/women/65.jpg" alt="Customer">
+              <h3 class="text-lg font-semibold text-green-700">Grace N.</h3>
+              <p class="text-gray-600 italic mt-2">"The poultry I bought was so fresh and healthy. I always recommend them to others!"</p>
+            </div>
+          </div>
+  
+          <!-- Item 2 -->
+          <div class="hidden duration-700 ease-in-out" data-carousel-item>
+            <div class="bg-white shadow-md rounded-xl p-6 text-center h-full flex flex-col justify-center">
+              <img class="w-16 h-16 mx-auto rounded-full mb-4" src="https://randomuser.me/api/portraits/men/32.jpg" alt="Customer">
+              <h3 class="text-lg font-semibold text-green-700">Michael O.</h3>
+              <p class="text-gray-600 italic mt-2">"Affordable and reliable supply of palm oil and fish. My restaurant depends on them!"</p>
+            </div>
+          </div>
+  
+          <!-- Item 3 -->
+          <div class="hidden duration-700 ease-in-out" data-carousel-item>
+            <div class="bg-white shadow-md rounded-xl p-6 text-center h-full flex flex-col justify-center">
+              <img class="w-16 h-16 mx-auto rounded-full mb-4" src="https://randomuser.me/api/portraits/women/44.jpg" alt="Customer">
+              <h3 class="text-lg font-semibold text-green-700">Chidinma A.</h3>
+              <p class="text-gray-600 italic mt-2">"They are tested and trusted. I’ve been buying from them for years without regret."</p>
+            </div>
+          </div>
+        </div>
+  
+        <!-- Slider indicators -->
+        <div class="absolute z-30 flex -translate-x-1/2 bottom-4 left-1/2 space-x-3">
+          <button type="button" class="w-3 h-3 rounded-full bg-green-600" aria-current="true" aria-label="Slide 1" data-carousel-slide-to="0"></button>
+          <button type="button" class="w-3 h-3 rounded-full bg-gray-400" aria-label="Slide 2" data-carousel-slide-to="1"></button>
+          <button type="button" class="w-3 h-3 rounded-full bg-gray-400" aria-label="Slide 3" data-carousel-slide-to="2"></button>
+        </div>
+  
+        <!-- Slider controls -->
+        <button type="button" class="absolute top-0 left-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group" data-carousel-prev>
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white shadow-md group-hover:bg-green-100">
+            <svg class="w-4 h-4 text-green-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+            </svg>
+          </span>
+        </button>
+        <button type="button" class="absolute top-0 right-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group" data-carousel-next>
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white shadow-md group-hover:bg-green-100">
+            <svg class="w-4 h-4 text-green-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+            </svg>
+          </span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+
+
+  
+
+  <!-- Contact Form -->
+  <section class="max-w-4xl mx-auto px-6 py-12">
+    <h2 class="text-3xl font-bold text-center text-green-700 mb-8" data-aos="zoom-in">Send Us a Message</h2>
+    
+    <!-- Option 1: Formspree (replace YOUR_FORM_ID with your ID) -->
+    <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" 
+          class="bg-white shadow-lg rounded-2xl p-8 grid gap-6" data-aos="fade-up">
+      <div class="grid md:grid-cols-2 gap-6">
+        <input type="text" name="name" placeholder="Your Name" required 
+               class="border p-3 rounded-xl w-full focus:ring-2 focus:ring-green-600">
+        <input type="email" name="email" placeholder="Your Email" required 
+               class="border p-3 rounded-xl w-full focus:ring-2 focus:ring-green-600">
+      </div>
+      <input type="text" name="subject" placeholder="Subject" 
+             class="border p-3 rounded-xl w-full focus:ring-2 focus:ring-green-600">
+      <textarea name="message" rows="5" placeholder="Your Message" required 
+                class="border p-3 rounded-xl w-full focus:ring-2 focus:ring-green-600"></textarea>
+      <button type="submit" class="bg-green-700 text-white py-3 rounded-xl hover:bg-green-800 transition">
+        Send Message
+      </button>
+    </form>
+  </section>
+
+  
+
+  <!-- Map Section -->
+  <section class="max-w-7xl mx-auto px-6 py-12">
+    <h2 class="text-3xl font-bold text-center text-green-700 mb-8" data-aos="zoom-in">Find Us Here</h2>
+    
+    <div class="grid md:grid-cols-2 gap-8">
+      
+      <!-- Head Office Map -->
+      <div class="rounded-2xl overflow-hidden shadow-lg" data-aos="fade-up">
+        <h3 class="text-xl font-semibold text-center text-green-700 py-2">Head Office</h3>
+        <iframe 
+          src="https://www.google.com/maps?q=No+1+Ebisike+Street,+off+7a+Faulks+Road,+Aba&output=embed" 
+          width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+
+      <!-- Farm Location Map -->
+      <div class="rounded-2xl overflow-hidden shadow-lg" data-aos="fade-up" data-aos-delay="200">
+        <h3 class="text-xl font-semibold text-center text-green-700 py-2">Farm Location</h3>
+        <iframe 
+          src="https://www.google.com/maps?q=Umuokwor+Village,+off+Obehie+Junction,+Km+25+Aba+to+Port+Harcourt+Express+Road,+Ukwa+West,+Abia+State&output=embed" 
+          width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+
+    </div>
+  </section>
+
+
+
+  
+  <!-- Footer Section -->
+  <footer class="bg-green-800 text-white py-12">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-8">
+  
+      <!-- Quick Links -->
+      <div>
+        <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+        <ul class="space-y-2">
+          <li><a href="index.html" class="hover:underline">Home</a></li>
+          <li><a href="about.html" class="hover:underline">About Us</a></li>
+          <li><a href="services.html" class="hover:underline">Our Services</a></li>
+          <li><a href="contact.html" class="hover:underline">Contact Us</a></li>
+        </ul>
+      </div>
+  
+      <!-- Social Media -->
+      <div>
+        <h3 class="text-lg font-semibold mb-4">Follow Us</h3>
+        <ul class="space-y-2">
+          <li>
+            <a href="#" class="flex items-center space-x-2 hover:underline">
+              <i class="fab fa-facebook"></i> <span>Facebook</span>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="flex items-center space-x-2 hover:underline">
+              <i class="fab fa-instagram"></i> <span>Instagram</span>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="flex items-center space-x-2 hover:underline">
+              <i class="fab fa-whatsapp"></i> <span>WhatsApp</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+  
+      <!-- Address -->
+      <div>
+        <h3 class="text-lg font-semibold mb-4">Our Address</h3>
+        <p class="text-sm">
+          No. 3 Ebisike Street, <br>
+          Aba, Abia State, Nigeria.
+        </p>
+      </div>
+  
+      
+  
+    </div>
+  
+    <!-- Bottom Bar -->
+    <div class="border-t border-green-700 mt-8 pt-6 text-center text-sm">
+      <p>&copy; 2025 Your Farm Name. All rights reserved.</p>
+    </div>
+  </footer>
+  
+  <!-- FontAwesome for social icons -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  
+  
+
+
+
+      <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/234803 574 6531" target="_blank" 
+  class="fixed bottom-6 right-6 flex items-center gap-2 bg-green-500 text-white px-4 py-3 rounded-full  shadow-lg hover:bg-green-600 transition-all">
+ <i class="fab fa-whatsapp text-2xl w-full"></i>
+ <span class="hidden sm:inline font-medium">Chat with us</span>
+</a>
+
+
+
+
+
+ <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+ <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/js/all.min.js"></script>
+
+</body>
+</html>
